@@ -101,3 +101,5 @@ If this plugin helped you, you can support the work with a small donation — ev
 
 - Original plugin: [dariowouters](https://github.com/dariowouters)
 - 1.61 port and keybind system: this fork
+
+https://www.pm-solucoes.com/plugins/
